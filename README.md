@@ -8,21 +8,9 @@ Pace는 약속 시간에 맞춰 언제 출발해야 할지 알려 주는 Android
 
 Android 파트의 역할을 나누고 서버 팀과 API 규격을 협의하며 QA를 진행했습니다. 캘린더와 경로 탭을 중심으로 일정 작성·수정, 장소 상세 화면, 출발 알림과 경로 일정 변환을 구현했습니다. 로그인과 사용자 설정 연동에도 참여했습니다.
 
-## 앱 화면
-
-| 월간 달력 | 주간 달력과 하루 일정 | 여러 날에 걸친 일정 배치 |
-| :---: | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/4918639c-f659-48da-8741-d5833a889d06" width="220" alt="선택한 날짜와 기간 일정을 표시한 월간 달력"> | <img src="https://github.com/user-attachments/assets/c7bf76ab-fdd0-49ec-a2e8-b6132b91bbd0" width="220" alt="일정 목록을 올렸을 때 선택한 주와 하루의 일정이 보이는 화면"> | <img src="https://github.com/user-attachments/assets/6ee65cd7-3bfb-4100-aec6-df57e2a45e99" width="220" alt="서로 겹치는 기간 일정을 다른 줄에 표시한 월간 달력"> |
-
-개발 중 촬영한 화면입니다. 아래에서 기능별로 구현 과정과 관련 코드를 펼쳐 볼 수 있습니다.
-
 ## 기능별 구현
 
 오후 3시 약속에 10분 일찍 도착하려면 오후 2시 50분을 기준으로 경로를 찾습니다. 출발 전과 약속 전에 각각 알림을 받고, 도착 예정 시각이 지나면 기기 캘린더에 일반 일정으로 기록을 남깁니다.
-
-<img src="./docs/readme/route-conversion.gif" width="800" alt="기기 캘린더에 일정을 저장하고 Room에서 확인한 뒤 서버에 원본 삭제를 요청하는 과정을 나타낸 설명 애니메이션">
-
-<sub>도착 예정 시각 이후의 처리 순서를 설명하는 애니메이션입니다. [변환 코드 보기](https://github.com/0Whitebird0/Pace_android/blob/develop/app/src/main/java/com/example/pace/data/repository/repositoryImpl/ScheduleRepositoryImpl.kt#L1458-L1548)</sub>
 
 ### 캘린더와 일정 관리
 
