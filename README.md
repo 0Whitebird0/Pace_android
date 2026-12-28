@@ -24,7 +24,10 @@
 
 ‘서울도서관 도서 반납’을 일반 일정으로 등록합니다. 날짜와 시간을 정하고 ‘서울’을 검색한 뒤, 지도에서 서울도서관을 선택해 저장합니다.
 
-[영상 보기 · 일반 일정 등록 · 16초](assets/demo/pace-register-general.mp4)
+<p align="center">
+  <img src="assets/demo/pace-register-general.webp" width="300" alt="서울도서관을 검색해 도서 반납 일정을 저장하는 과정"><br>
+  <sub>16초 · <a href="assets/demo/pace-register-general.mp4">MP4 원본</a></sub>
+</p>
 
 <details>
 <summary>일반 일정 등록 화면 보기</summary>
@@ -39,7 +42,10 @@
 
 공연 일정에는 서울도서관에서 성수아트홀까지 가는 길을 저장합니다. ‘성수’를 검색해 공연장을 고른 뒤, 오후 7시 50분에 도착하는 네 가지 경로 중 시청역에서 2호선을 타는 경로를 선택합니다.
 
-[영상 보기 · 경로 일정 등록 · 24초](assets/demo/pace-register-route.mp4)
+<p align="center">
+  <img src="assets/demo/pace-register-route.webp" width="300" alt="성수아트홀을 검색하고 네 가지 경로를 비교해 공연 일정을 저장하는 과정"><br>
+  <sub>24초 · <a href="assets/demo/pace-register-route.mp4">MP4 원본</a></sub>
+</p>
 
 <details>
 <summary>경로 일정 등록 화면 보기</summary>
@@ -60,7 +66,10 @@
 - 매주 반복하는 일정은 이번 주만 옮기거나 전체 일정을 한 번에 수정할 수 있습니다.
 - 제목으로 일정을 검색하고 색상과 경로 포함 여부로 결과를 좁힐 수 있습니다. 편집 모드에서는 여러 일정을 골라 한 번에 삭제할 수 있습니다.
 
-[영상 보기 · 홈에서 일정 고정하기, 달력과 검색으로 일정 찾기 · 18초](assets/demo/pace-calendar.mp4)
+<p align="center">
+  <img src="assets/demo/pace-calendar.webp" width="300" alt="홈에서 일정을 고정하고 달력과 검색으로 일정을 찾는 과정"><br>
+  <sub>18초 · <a href="assets/demo/pace-calendar.mp4">MP4 원본</a></sub>
+</p>
 
 <details>
 <summary>달력과 일정 관리 화면 보기</summary>
@@ -79,7 +88,10 @@
 - 경로를 펼치면 도보 구간과 승하차 지점, 중간 정거장을 볼 수 있습니다.
 - 경로 탭에서 이동 경로가 있는 일정만 날짜별로 모아 보고, 저장한 경로를 다시 열 수 있습니다.
 
-[영상 보기 · 저장한 경로와 하차 위치 확인 · 10초](assets/demo/pace-route.mp4)
+<p align="center">
+  <img src="assets/demo/pace-route.webp" width="300" alt="저장한 이동 경로에서 지하철 정거장과 하차 후 도보 구간을 확인하는 과정"><br>
+  <sub>10초 · <a href="assets/demo/pace-route.mp4">MP4 원본</a></sub>
+</p>
 
 <details>
 <summary>저장한 경로와 하차 안내 보기</summary>
@@ -102,7 +114,10 @@
 
 카카오로 로그인한 뒤 사용할 캘린더와 ‘미리 도착’ 시간, 출발·일정 알림을 설정합니다. 홈의 설정에서는 새 일정을 저장할 기본 캘린더와 앱에 표시할 캘린더를 따로 선택할 수 있습니다.
 
-[영상 보기 · 미리 도착 시간과 알림 설정 · 12초](assets/demo/pace-settings.mp4)
+<p align="center">
+  <img src="assets/demo/pace-settings.webp" width="300" alt="미리 도착 시간과 일정 알림, 출발 알림을 설정하는 과정"><br>
+  <sub>12초 · <a href="assets/demo/pace-settings.mp4">MP4 원본</a></sub>
+</p>
 
 <details>
 <summary>캘린더와 알림 설정 화면 보기</summary>
